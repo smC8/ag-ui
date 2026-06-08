@@ -1,0 +1,315 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - complementary "Primary navigation" [ref=e3]:
+      - generic [ref=e4]:
+        - generic [ref=e6]: lynqx
+        - generic [ref=e7]: v2.4
+      - button "HDFC · Lynqx Hub Bank · Customer console" [ref=e615] [cursor=pointer]:
+        - img [ref=e616]
+        - generic [ref=e14]:
+          - generic [ref=e15]: HDFC · Lynqx Hub
+          - generic [ref=e16]: Bank · Customer console
+        - img [ref=e17]
+      - navigation [ref=e19]:
+        - generic [ref=e20]:
+          - generic [ref=e21]: Operate
+          - button "Overview" [ref=e22] [cursor=pointer]:
+            - img [ref=e23]
+            - generic [ref=e26]: Overview
+          - button "Copilot AI" [ref=e27] [cursor=pointer]:
+            - img [ref=e28]
+            - generic [ref=e30]: Copilot
+            - generic [ref=e31]: AI
+          - button "Operations" [ref=e51] [cursor=pointer]:
+            - img [ref=e619]
+            - generic [ref=e54]: Operations
+        - generic [ref=e55]:
+          - generic [ref=e56]: Configure
+          - button "Marketplace" [ref=e621] [cursor=pointer]:
+            - img [ref=e622]
+            - generic [ref=e627]: Marketplace
+          - button "Team" [ref=e628] [cursor=pointer]:
+            - img [ref=e629]
+            - generic [ref=e634]: Team
+          - button "Settings" [ref=e635] [cursor=pointer]:
+            - img [ref=e636]
+            - generic [ref=e639]: Settings
+      - generic [ref=e84]:
+        - generic [ref=e87]: All systems normal
+        - generic [ref=e88]: 99.98% · 142ms p95
+    - generic [ref=e91]:
+      - generic [ref=e92]:
+        - generic [ref=e93]:
+          - img [ref=e94]
+          - text: Bank-ops copilot · powered by CopilotKit + Zigflow
+        - heading "Operate the channel in natural language." [level=1] [ref=e640]
+        - paragraph [ref=e97]: Operate the channel in natural language. Diagnose failures, watch protocol drift, see customer health — every response renders as a structured card you can act on.
+      - generic [ref=e98]:
+        - generic [ref=e99]:
+          - img [ref=e101]
+          - textbox "Describe what you need — Lynqx will plan, query, and render a card you can act on…" [ref=e103]
+          - button "Send" [disabled]:
+            - text: Send
+            - img
+        - generic [ref=e104]:
+          - generic [ref=e105]: Try
+          - button "Why did HDFC's SFTP batch fail last night?" [ref=e641] [cursor=pointer]
+          - button "Diff today's ICICI pacs.002 against our registered schema" [ref=e642] [cursor=pointer]
+          - button "Which enterprise customers have the highest payment failure rate this quarter?" [ref=e643] [cursor=pointer]
+      - generic [ref=e110]:
+        - generic [ref=e111]: How it runs
+        - generic [ref=e112]:
+          - generic [ref=e113]:
+            - img [ref=e114]
+            - generic [ref=e116]:
+              - generic [ref=e117]: Natural language
+              - generic [ref=e118]: user intent
+          - img [ref=e119]
+        - generic [ref=e121]:
+          - generic [ref=e122]:
+            - img [ref=e123]
+            - generic [ref=e125]:
+              - generic [ref=e126]: CopilotKit
+              - generic [ref=e127]: frontend
+          - img [ref=e128]
+        - generic [ref=e130]:
+          - generic [ref=e131]:
+            - img [ref=e132]
+            - generic [ref=e137]:
+              - generic [ref=e138]: AG-UI ⇄ Zigflow
+              - generic [ref=e139]: agent backend
+          - img [ref=e140]
+        - generic [ref=e142]:
+          - generic [ref=e143]:
+            - img [ref=e144]
+            - generic [ref=e146]:
+              - generic [ref=e147]: Lynqx API
+              - generic [ref=e148]: payments · balances
+          - img [ref=e149]
+        - generic [ref=e152]:
+          - img [ref=e153]
+          - generic [ref=e156]:
+            - generic [ref=e157]: Generative UI
+            - generic [ref=e158]: rendered card
+      - generic [ref=e159]:
+        - generic [ref=e160]: Live transcript · session 8f4a · this workspace
+        - generic [ref=e161]:
+          - generic [ref=e162]:
+            - generic [ref=e163]: AK
+            - generic [ref=e164]: Why did HDFC's SFTP batch fail last night?
+          - generic [ref=e644]:
+            - generic [ref=e646]:
+              - generic [ref=e647]:
+                - generic [ref=e648]:
+                  - img [ref=e649]
+                  - text: Generated
+                - generic [ref=e651]: · sourced from Zigflow execution z_8842 · HDFC bulletin 2026-05-14
+                - generic [ref=e652]:
+                  - button "Copy" [ref=e653] [cursor=pointer]:
+                    - img [ref=e654]
+                  - button "Regenerate" [ref=e657] [cursor=pointer]:
+                    - img [ref=e658]
+              - generic [ref=e661]: "Root cause: HDFC enforced Cdtr/PstlAdr/Ctry on PAIN.001 starting 14 May. 173 of 184 records in your nightly batch dropped because the mapping omits the field. One-click patch available for your DataWeave transform."
+            - generic [ref=e662]:
+              - generic [ref=e663]:
+                - generic [ref=e664]:
+                  - generic [ref=e665]: 23:14:00
+                  - img [ref=e667]
+                  - generic [ref=e669]:
+                    - generic [ref=e670]: SFTP connection
+                    - generic [ref=e671]: HDFC sftp.hdfc.in:22 · connected
+                - generic [ref=e672]:
+                  - generic [ref=e673]: 23:14:02
+                  - img [ref=e675]
+                  - generic [ref=e677]:
+                    - generic [ref=e678]: SFTP handshake
+                    - generic [ref=e679]: TLS 1.3 · cipher AES_256_GCM
+                - generic [ref=e680]:
+                  - generic [ref=e681]: 23:14:04
+                  - img [ref=e683]
+                  - generic [ref=e685]:
+                    - generic [ref=e686]: Drop file PAIN.001.xml
+                    - generic [ref=e687]: 184 records · 2.4 MB
+                - generic [ref=e688]:
+                  - generic [ref=e689]: 23:14:05
+                  - img [ref=e691]
+                  - generic [ref=e693]:
+                    - generic [ref=e694]: Bank ack 11 lines
+                    - generic [ref=e695]: CAMT.054 received
+                - generic [ref=e696]:
+                  - generic [ref=e697]: 23:14:11
+                  - img [ref=e699]
+                  - generic [ref=e701]:
+                    - generic [ref=e702]: Schema validate
+                    - generic [ref=e703]: 173 records failed · CdtTrfTxInf/Cdtr/PstlAdr missing
+                - generic [ref=e704]:
+                  - generic [ref=e705]: 23:14:11
+                  - img [ref=e707]
+                  - generic [ref=e709]:
+                    - generic [ref=e710]: Batch rejected
+                    - generic [ref=e711]: "Bank policy: Cdtr/PstlAdr/Ctry required as of 14 May"
+              - generic [ref=e712]:
+                - generic [ref=e713]: Suggested patch · mapping.dwl
+                - generic [ref=e714]: // add country code to creditor postal address
+                - generic [ref=e715]: "Cdtr: {"
+                - generic [ref=e716]: "Nm: payee.name,"
+                - generic [ref=e717]: "PstlAdr: {"
+                - generic [ref=e718]: "Ctry: payee.country // + new"
+                - generic [ref=e719]: "}"
+                - generic [ref=e720]: "}"
+            - generic [ref=e721]:
+              - button "Apply mapping patch & re-submit" [ref=e722] [cursor=pointer]:
+                - img [ref=e723]
+                - text: Apply mapping patch & re-submit
+              - button "Open full trace" [ref=e725] [cursor=pointer]:
+                - img [ref=e726]
+                - text: Open full trace
+              - button "Notify Indus Treasury" [ref=e728] [cursor=pointer]
+        - generic [ref=e227]:
+          - generic [ref=e228]:
+            - generic [ref=e229]: AK
+            - generic [ref=e230]: Diff today's ICICI pacs.002 against our registered schema
+          - generic [ref=e729]:
+            - generic [ref=e731]:
+              - generic [ref=e732]:
+                - generic [ref=e733]:
+                  - img [ref=e734]
+                  - text: Generated
+                - generic [ref=e736]: · sourced from Schema registry · ICICI · 248 payloads sampled
+                - generic [ref=e737]:
+                  - button "Copy" [ref=e738] [cursor=pointer]:
+                    - img [ref=e739]
+                  - button "Regenerate" [ref=e742] [cursor=pointer]:
+                    - img [ref=e743]
+              - generic [ref=e746]: ICICI's pacs.002 response began including <CdtTrfTxInf> blocks 14h ago — not in your registered mapping. 2 of 4 customers consuming this feed will silently drop the new data.
+            - generic [ref=e747]:
+              - generic [ref=e748]:
+                - generic [ref=e749]:
+                  - generic [ref=e750]: REGISTERED · v2.3
+                  - generic [ref=e751]: <FIToFIPmtStsRpt>
+                  - generic [ref=e752]: <GrpHdr/>
+                  - generic [ref=e753]: <OrgnlGrpInfAndSts/>
+                  - generic [ref=e754]: <TxInfAndSts>
+                  - generic [ref=e755]: <StsId/>
+                  - generic [ref=e756]: <TxSts/>
+                  - generic [ref=e757]: </TxInfAndSts>
+                  - generic [ref=e758]: </FIToFIPmtStsRpt>
+                - generic [ref=e759]:
+                  - generic [ref=e760]: OBSERVED · live
+                  - generic [ref=e761]: <FIToFIPmtStsRpt>
+                  - generic [ref=e762]: <GrpHdr/>
+                  - generic [ref=e763]: <OrgnlGrpInfAndSts/>
+                  - generic [ref=e764]: <TxInfAndSts>
+                  - generic [ref=e765]: <StsId/>
+                  - generic [ref=e766]: <TxSts/>
+                  - generic [ref=e767]: <CdtTrfTxInf/> // + new
+                  - generic [ref=e768]: </TxInfAndSts>
+                  - generic [ref=e769]: </FIToFIPmtStsRpt>
+              - generic [ref=e770]:
+                - generic [ref=e771]:
+                  - generic [ref=e772]: First seen
+                  - generic [ref=e773]: 14h ago
+                - generic [ref=e774]:
+                  - generic [ref=e775]: Payloads affected
+                  - generic [ref=e776]: 248 / 248
+                - generic [ref=e777]:
+                  - generic [ref=e778]: Downstream impact
+                  - generic [ref=e779]: 2 customers
+            - generic [ref=e780]:
+              - button "Generate & review DataWeave patch" [ref=e781] [cursor=pointer]:
+                - img [ref=e782]
+                - text: Generate & review DataWeave patch
+              - button "Pin schema · alert customers" [ref=e784] [cursor=pointer]
+              - button "Mark as expected drift" [ref=e785] [cursor=pointer]
+        - generic [ref=e300]:
+          - generic [ref=e301]:
+            - generic [ref=e302]: AK
+            - generic [ref=e303]: Which of our customers have the highest payment failure rate this quarter?
+          - generic [ref=e786]:
+            - generic [ref=e788]:
+              - generic [ref=e789]:
+                - generic [ref=e790]:
+                  - img [ref=e791]
+                  - text: Generated
+                - generic [ref=e793]: · sourced from 673,145 calls · Apr–May 2026 · 6 customers
+                - generic [ref=e794]:
+                  - button "Copy" [ref=e795] [cursor=pointer]:
+                    - img [ref=e796]
+                  - button "Regenerate" [ref=e799] [cursor=pointer]:
+                    - img [ref=e800]
+              - generic [ref=e803]:
+                - text: Quarter-to-date payment failure rate by customer.
+                - strong [ref=e804]: Bharat Foods
+                - text: is 8.7× the channel average — concentrated in RTGS>₹2L with the same beneficiary IFSC error.
+            - generic [ref=e806]:
+              - generic [ref=e807]:
+                - generic [ref=e808]:
+                  - generic [ref=e809]: Bharat Foods
+                  - generic [ref=e810]: Starter · 21,944 calls
+                - generic [ref=e813]: 0.61%
+                - generic [ref=e814]: $3.0M
+              - generic [ref=e815]:
+                - generic [ref=e816]:
+                  - generic [ref=e817]: Voltaire Logistics
+                  - generic [ref=e818]: Scale · 94,280 calls
+                - generic [ref=e821]: 0.18%
+                - generic [ref=e822]: $12.1M
+              - generic [ref=e823]:
+                - generic [ref=e824]:
+                  - generic [ref=e825]: Norden Pharma
+                  - generic [ref=e826]: Growth · 56,120 calls
+                - generic [ref=e829]: 0.07%
+                - generic [ref=e830]: $8.4M
+              - generic [ref=e831]:
+                - generic [ref=e832]:
+                  - generic [ref=e833]: Indus Treasury
+                  - generic [ref=e834]: Growth · 184,502 calls
+                - generic [ref=e837]: 0.04%
+                - generic [ref=e838]: $24.6M
+              - generic [ref=e839]:
+                - generic [ref=e840]:
+                  - generic [ref=e841]: Lattice Pay
+                  - generic [ref=e842]: Enterprise · 312,088 calls
+                - generic [ref=e845]: 0.02%
+                - generic [ref=e846]: $48.2M
+            - generic [ref=e847]:
+              - button "Send weekly digest to Bharat Foods" [ref=e848] [cursor=pointer]:
+                - img [ref=e849]
+                - text: Send weekly digest to Bharat Foods
+              - button "Open customer drill-down" [ref=e851] [cursor=pointer]:
+                - img [ref=e852]
+                - text: Open customer drill-down
+      - generic [ref=e358]:
+        - generic [ref=e359]: More capabilities for this workspace
+        - generic [ref=e360]:
+          - generic [ref=e361]:
+            - generic [ref=e362]:
+              - img [ref=e854]
+              - generic [ref=e366]: Schema & onboarding copilot
+            - generic [ref=e367]: Describe a new partner's API in plain English. Lynqx generates the DataWeave mapping, Zigflow config, and test payloads.
+            - button "Try it" [ref=e368] [cursor=pointer]:
+              - text: Try it
+              - img [ref=e369]
+          - generic [ref=e371]:
+            - generic [ref=e372]:
+              - img [ref=e856]
+              - generic [ref=e376]: Volume intelligence
+            - generic [ref=e377]: Live drill-downs over your channel without a BI tool — slice by rail, time, or counterparty.
+            - button "Try it" [ref=e378] [cursor=pointer]:
+              - text: Try it
+              - img [ref=e379]
+          - generic [ref=e381]:
+            - generic [ref=e382]:
+              - img [ref=e859]
+              - generic [ref=e388]: Customer health digest
+            - generic [ref=e389]: Auto-generated weekly summaries per customer, ready to send.
+            - button "Try it" [ref=e390] [cursor=pointer]:
+              - text: Try it
+              - img [ref=e391]
+  - button "Open Next.js Dev Tools" [ref=e398] [cursor=pointer]:
+    - img [ref=e399]
+  - alert [ref=e410]
+  - button "Web Inspector" [ref=e412]:
+    - note [ref=e413]:
+      - generic [ref=e414]: "🪁 Big update: Series A, Threads and CopilotKit Enterprise Intelligence"
+    - img "Inspector logo" [ref=e416]

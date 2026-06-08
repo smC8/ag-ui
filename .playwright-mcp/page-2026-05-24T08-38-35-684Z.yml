@@ -1,0 +1,153 @@
+- generic [ref=e1]:
+  - generic [ref=e2]:
+    - complementary "Primary navigation" [ref=e3]:
+      - generic [ref=e4]:
+        - generic [ref=e6]: lynqx
+        - generic [ref=e7]: v2.4
+      - button "Indus Treasury Corporate · Executive" [ref=e9] [cursor=pointer]:
+        - img [ref=e11]
+        - generic [ref=e14]:
+          - generic [ref=e15]: Indus Treasury
+          - generic [ref=e16]: Corporate · Executive
+        - img [ref=e17]
+      - navigation [ref=e19]:
+        - generic [ref=e20]:
+          - generic [ref=e21]: Operate
+          - button "Overview" [ref=e22] [cursor=pointer]:
+            - img [ref=e23]
+            - generic [ref=e26]: Overview
+          - button "Copilot AI" [active] [ref=e27] [cursor=pointer]:
+            - img [ref=e28]
+            - generic [ref=e30]: Copilot
+            - generic [ref=e31]: AI
+          - button "Accounts" [ref=e32] [cursor=pointer]:
+            - img [ref=e33]
+            - generic [ref=e36]: Accounts
+          - button "Transactions" [ref=e37] [cursor=pointer]:
+            - img [ref=e38]
+            - generic [ref=e40]: Transactions
+          - button "Statements" [ref=e41] [cursor=pointer]:
+            - img [ref=e42]
+            - generic [ref=e45]: Statements
+          - button "Link account" [ref=e46] [cursor=pointer]:
+            - img [ref=e47]
+            - generic [ref=e50]: Link account
+          - button "Operations" [ref=e51] [cursor=pointer]:
+            - img [ref=e52]
+            - generic [ref=e54]: Operations
+        - generic [ref=e55]:
+          - generic [ref=e56]: Develop
+          - button "Developer" [ref=e57] [cursor=pointer]:
+            - img [ref=e58]
+            - generic [ref=e61]: Developer
+        - generic [ref=e62]:
+          - generic [ref=e63]: Configure
+          - button "Marketplace" [ref=e64] [cursor=pointer]:
+            - img [ref=e65]
+            - generic [ref=e70]: Marketplace
+          - button "Team" [ref=e71] [cursor=pointer]:
+            - img [ref=e72]
+            - generic [ref=e77]: Team
+          - button "Settings" [ref=e78] [cursor=pointer]:
+            - img [ref=e79]
+            - generic [ref=e82]: Settings
+      - generic [ref=e84]:
+        - generic [ref=e87]: All systems normal
+        - generic [ref=e88]: 99.98% · 142ms p95
+    - generic [ref=e91]:
+      - generic [ref=e92]:
+        - generic [ref=e93]:
+          - img [ref=e94]
+          - text: Treasury copilot · powered by CopilotKit + Zigflow
+        - heading "Ask Lynqx anything about cash, payments, or reconciliation." [level=1] [ref=e96]
+        - paragraph [ref=e97]: Ask in plain language. Lynqx parses the intent, queries your live data layer, and renders a structured, actionable card — never a wall of text.
+      - generic [ref=e98]:
+        - generic [ref=e99]:
+          - img [ref=e101]
+          - textbox "Describe what you need — Lynqx will plan, query, and render a card you can act on…" [ref=e103]
+          - button "Send" [disabled]:
+            - text: Send
+            - img
+        - generic [ref=e104]:
+          - generic [ref=e105]: Try
+          - button "What's our net USD position across HDFC and Citi as of this morning?" [ref=e106] [cursor=pointer]
+          - button "Pay invoice INV-2041 to Tata Consulting, ₹12.4L from ICICI OpEx, approve by EOD" [ref=e107] [cursor=pointer]
+          - button "30-day cash forecast if the Siemens payment delays by 2 weeks" [ref=e108] [cursor=pointer]
+      - generic [ref=e110]:
+        - generic [ref=e111]: How it runs
+        - generic [ref=e112]:
+          - generic [ref=e113]:
+            - img [ref=e114]
+            - generic [ref=e116]:
+              - generic [ref=e117]: Natural language
+              - generic [ref=e118]: user intent
+          - img [ref=e119]
+        - generic [ref=e121]:
+          - generic [ref=e122]:
+            - img [ref=e123]
+            - generic [ref=e125]:
+              - generic [ref=e126]: CopilotKit
+              - generic [ref=e127]: frontend
+          - img [ref=e128]
+        - generic [ref=e130]:
+          - generic [ref=e131]:
+            - img [ref=e132]
+            - generic [ref=e137]:
+              - generic [ref=e138]: AG-UI ⇄ Zigflow
+              - generic [ref=e139]: agent backend
+          - img [ref=e140]
+        - generic [ref=e142]:
+          - generic [ref=e143]:
+            - img [ref=e144]
+            - generic [ref=e146]:
+              - generic [ref=e147]: Lynqx API
+              - generic [ref=e148]: payments · balances
+          - img [ref=e149]
+        - generic [ref=e152]:
+          - img [ref=e153]
+          - generic [ref=e156]:
+            - generic [ref=e157]: Generative UI
+            - generic [ref=e158]: rendered card
+      - generic [ref=e160]: Live transcript · session 8f4a · this workspace
+      - generic [ref=e161]:
+        - generic [ref=e162]: More capabilities for this workspace
+        - generic [ref=e163]:
+          - generic [ref=e164]:
+            - generic [ref=e165]:
+              - img [ref=e167]
+              - generic [ref=e169]: Exception resolution desk
+            - generic [ref=e170]: Failed payments arrive as a clickable card — error code, plain-English cause, retry / amend / reject actions.
+            - button "Try it" [ref=e171] [cursor=pointer]:
+              - text: Try it
+              - img [ref=e172]
+          - generic [ref=e174]:
+            - generic [ref=e175]:
+              - img [ref=e177]
+              - generic [ref=e179]: Regulatory & audit copilot
+            - generic [ref=e180]: Compiles audit-ready exports — every outbound payment above $100K, with approval chain attached.
+            - button "Try it" [ref=e181] [cursor=pointer]:
+              - text: Try it
+              - img [ref=e182]
+          - generic [ref=e184]:
+            - generic [ref=e185]:
+              - img [ref=e187]
+              - generic [ref=e191]: ERP reconciliation assistant
+            - generic [ref=e192]: Finds SAP open items without matching statement lines and lets you investigate / write-off / escalate in line.
+            - button "Try it" [ref=e193] [cursor=pointer]:
+              - text: Try it
+              - img [ref=e194]
+  - text: Reset filters Export JSON Clear events
+  - generic [ref=e200] [cursor=pointer]:
+    - button "Open Next.js Dev Tools" [ref=e201]:
+      - img [ref=e202]
+    - generic [ref=e212]:
+      - button "Open issues overlay" [ref=e213]:
+        - generic [ref=e235]:
+          - generic [ref=e236]: "5"
+          - generic [ref=e237]: "6"
+        - generic [ref=e217]:
+          - text: Issue
+          - generic [ref=e218]: s
+      - button "Collapse issues badge" [ref=e219]:
+        - img [ref=e220]
+  - alert [ref=e205]

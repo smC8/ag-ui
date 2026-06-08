@@ -1,0 +1,88 @@
+- generic [ref=e1]:
+  - generic [active]:
+    - generic [ref=e207]:
+      - generic [ref=e208]:
+        - generic [ref=e209]:
+          - navigation [ref=e210]:
+            - button "previous" [disabled] [ref=e211]:
+              - img "previous" [ref=e212]
+            - generic [ref=e214]:
+              - generic [ref=e215]: 1/
+              - text: "1"
+            - button "next" [disabled] [ref=e216]:
+              - img "next" [ref=e217]
+          - img
+        - generic [ref=e219]:
+          - generic [ref=e220]:
+            - img [ref=e221]
+            - generic "Latest available version is detected (16.2.6)." [ref=e223]: Next.js 16.2.6
+            - generic [ref=e224]: Turbopack
+          - img
+      - dialog "Runtime Error" [ref=e226]:
+        - generic [ref=e229]:
+          - generic [ref=e230]:
+            - generic [ref=e231]:
+              - generic [ref=e233]: Runtime Error
+              - generic [ref=e234]:
+                - button "Copy Error Info" [ref=e235] [cursor=pointer]:
+                  - img [ref=e236]
+                - button "No related documentation found" [disabled] [ref=e238]:
+                  - img [ref=e239]
+                - button "Copy DevTools URL for Chrome" [ref=e241] [cursor=pointer]:
+                  - img [ref=e242]
+            - generic [ref=e251]: "useAgent: Agent 'default' not found after runtime sync (runtimeUrl=/api/copilotkit). No agents registered. Verify your runtime /info and/or agents__unsafe_dev_only."
+          - generic [ref=e252]:
+            - generic [ref=e253]:
+              - paragraph [ref=e255]:
+                - img [ref=e257]
+                - generic [ref=e260]: app/CopilotProvider.tsx (8:7) @ CopilotProvider
+                - button "Open in editor" [ref=e261] [cursor=pointer]:
+                  - img [ref=e263]
+              - generic [ref=e266]:
+                - generic [ref=e267]: 6 | return (
+                - generic [ref=e268]: 7 | <>
+                - generic [ref=e269]: "> 8 | <CopilotKit runtimeUrl=\"/api/copilotkit\" showDevConsole={false}>"
+                - generic [ref=e270]: "| ^"
+                - generic [ref=e271]: "9 | {children}"
+                - generic [ref=e272]: 10 | </CopilotKit>
+                - generic [ref=e273]: "11 | {/* Hide CopilotKit's floating web inspector button */}"
+            - generic [ref=e274]:
+              - generic [ref=e275]:
+                - paragraph [ref=e276]:
+                  - text: Call Stack
+                  - generic [ref=e277]: "22"
+                - button "Show 20 ignore-listed frame(s)" [ref=e278] [cursor=pointer]:
+                  - text: Show 20 ignore-listed frame(s)
+                  - img [ref=e279]
+              - generic [ref=e281]:
+                - generic [ref=e282]:
+                  - text: CopilotProvider
+                  - button "Open CopilotProvider in editor" [ref=e283] [cursor=pointer]:
+                    - img [ref=e284]
+                - text: app/CopilotProvider.tsx (8:7)
+              - generic [ref=e286]:
+                - generic [ref=e287]:
+                  - text: RootLayout
+                  - button "Open RootLayout in editor" [ref=e288] [cursor=pointer]:
+                    - img [ref=e289]
+                - text: app/layout.tsx (25:9)
+        - generic [ref=e291]: "1"
+        - generic [ref=e292]: "2"
+    - generic [ref=e200] [cursor=pointer]:
+      - button "Open Next.js Dev Tools" [ref=e201]:
+        - img [ref=e202]
+      - generic [ref=e293]:
+        - button "Open issues overlay" [ref=e294]:
+          - generic [ref=e295]:
+            - generic [ref=e296]: "0"
+            - generic [ref=e297]: "1"
+          - generic [ref=e298]: Issue
+        - button "Collapse issues badge" [ref=e299]:
+          - img [ref=e300]
+  - generic [ref=e303]:
+    - img [ref=e304]
+    - heading "This page couldn’t load" [level=1] [ref=e306]
+    - paragraph [ref=e307]: Reload to try again, or go back.
+    - generic [ref=e308]:
+      - button "Reload" [ref=e310] [cursor=pointer]
+      - button "Back" [ref=e311] [cursor=pointer]

@@ -1,0 +1,330 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - complementary "Primary navigation" [ref=e3]:
+      - generic [ref=e4]:
+        - generic [ref=e6]: lynqx
+        - generic [ref=e7]: v2.4
+      - button "Indus Treasury Corporate · Executive" [ref=e9] [cursor=pointer]:
+        - img [ref=e11]
+        - generic [ref=e14]:
+          - generic [ref=e15]: Indus Treasury
+          - generic [ref=e16]: Corporate · Executive
+        - img [ref=e17]
+      - navigation [ref=e19]:
+        - generic [ref=e20]:
+          - generic [ref=e21]: Operate
+          - button "Overview" [ref=e22] [cursor=pointer]:
+            - img [ref=e23]
+            - generic [ref=e26]: Overview
+          - button "Copilot AI" [ref=e27] [cursor=pointer]:
+            - img [ref=e28]
+            - generic [ref=e30]: Copilot
+            - generic [ref=e31]: AI
+          - button "Accounts" [ref=e32] [cursor=pointer]:
+            - img [ref=e33]
+            - generic [ref=e36]: Accounts
+          - button "Transactions" [ref=e37] [cursor=pointer]:
+            - img [ref=e38]
+            - generic [ref=e40]: Transactions
+          - button "Statements" [ref=e41] [cursor=pointer]:
+            - img [ref=e42]
+            - generic [ref=e45]: Statements
+          - button "Link account" [ref=e46] [cursor=pointer]:
+            - img [ref=e47]
+            - generic [ref=e50]: Link account
+          - button "Operations" [ref=e51] [cursor=pointer]:
+            - img [ref=e52]
+            - generic [ref=e54]: Operations
+        - generic [ref=e55]:
+          - generic [ref=e56]: Develop
+          - button "Developer" [ref=e57] [cursor=pointer]:
+            - img [ref=e58]
+            - generic [ref=e61]: Developer
+        - generic [ref=e62]:
+          - generic [ref=e63]: Configure
+          - button "Marketplace" [ref=e64] [cursor=pointer]:
+            - img [ref=e65]
+            - generic [ref=e70]: Marketplace
+          - button "Team" [ref=e71] [cursor=pointer]:
+            - img [ref=e72]
+            - generic [ref=e77]: Team
+          - button "Settings" [ref=e78] [cursor=pointer]:
+            - img [ref=e79]
+            - generic [ref=e82]: Settings
+      - generic [ref=e84]:
+        - generic [ref=e87]: All systems normal
+        - generic [ref=e88]: 99.98% · 142ms p95
+    - generic [ref=e91]:
+      - generic [ref=e92]:
+        - generic [ref=e93]:
+          - img [ref=e94]
+          - text: Treasury copilot · powered by CopilotKit + Zigflow
+        - heading "Ask Lynqx anything about cash, payments, or reconciliation." [level=1] [ref=e96]
+        - paragraph [ref=e97]: Ask in plain language. Lynqx parses the intent, queries your live data layer, and renders a structured, actionable card — never a wall of text.
+      - generic [ref=e98]:
+        - generic [ref=e99]:
+          - img [ref=e101]
+          - textbox "Describe what you need — Lynqx will plan, query, and render a card you can act on…" [ref=e103]
+          - button "Working…" [disabled]:
+            - img
+            - text: Working…
+        - generic [ref=e104]:
+          - generic [ref=e105]: Try
+          - button "What's our net USD position across HDFC and Citi as of this morning?" [ref=e106] [cursor=pointer]
+          - button "Pay invoice INV-2041 to Tata Consulting, ₹12.4L from ICICI OpEx, approve by EOD" [ref=e107] [cursor=pointer]
+          - button "30-day cash forecast if the Siemens payment delays by 2 weeks" [ref=e108] [cursor=pointer]
+      - generic [ref=e110]:
+        - generic [ref=e111]: How it runs
+        - generic [ref=e112]:
+          - generic [ref=e113]:
+            - img [ref=e114]
+            - generic [ref=e116]:
+              - generic [ref=e117]: Natural language
+              - generic [ref=e118]: user intent
+          - img [ref=e119]
+        - generic [ref=e121]:
+          - generic [ref=e122]:
+            - img [ref=e123]
+            - generic [ref=e125]:
+              - generic [ref=e126]: CopilotKit
+              - generic [ref=e127]: frontend
+          - img [ref=e128]
+        - generic [ref=e130]:
+          - generic [ref=e131]:
+            - img [ref=e132]
+            - generic [ref=e137]:
+              - generic [ref=e138]: AG-UI ⇄ Zigflow
+              - generic [ref=e139]: agent backend
+          - img [ref=e140]
+        - generic [ref=e142]:
+          - generic [ref=e143]:
+            - img [ref=e144]
+            - generic [ref=e146]:
+              - generic [ref=e147]: Lynqx API
+              - generic [ref=e148]: payments · balances
+          - img [ref=e149]
+        - generic [ref=e152]:
+          - img [ref=e153]
+          - generic [ref=e156]:
+            - generic [ref=e157]: Generative UI
+            - generic [ref=e158]: rendered card
+      - generic [ref=e159]:
+        - generic [ref=e160]: Live transcript · session 8f4a · this workspace
+        - generic [ref=e414]: Planning · resolving entities · drafting structured response…
+        - generic [ref=e161]:
+          - generic [ref=e162]:
+            - generic [ref=e163]: AK
+            - generic [ref=e164]: Investigate payment failures from the last hour and give me a root cause analysis
+          - generic [ref=e415]:
+            - generic [ref=e416]:
+              - img [ref=e417]
+              - text: Zigflow investigation · Temporal
+            - generic [ref=e422]: Starting investigation…
+        - generic [ref=e219]:
+          - generic [ref=e220]:
+            - generic [ref=e221]: AK
+            - generic [ref=e222]: 30-day cash forecast — what if the Siemens payment delays by 2 weeks?
+          - generic [ref=e423]:
+            - generic [ref=e425]:
+              - generic [ref=e426]:
+                - generic [ref=e427]:
+                  - img [ref=e428]
+                  - text: Generated
+                - generic [ref=e430]: · sourced from CAMT.053 history · scheduled payments · SAP open items
+                - generic [ref=e431]:
+                  - button "Copy" [ref=e432] [cursor=pointer]:
+                    - img [ref=e433]
+                  - button "Regenerate" [ref=e436] [cursor=pointer]:
+                    - img [ref=e437]
+              - generic [ref=e440]:
+                - text: 30-day cash position with the
+                - strong [ref=e441]: Siemens delay
+                - text: scenario applied. Position dips to
+                - strong [ref=e442]: $48.2M
+                - text: on day 17 — still ahead of your $40M floor, but tighter than baseline.
+            - generic [ref=e443]:
+              - generic [ref=e444]:
+                - generic [ref=e445]:
+                  - generic [ref=e446]: Today
+                  - generic [ref=e447]: $72.4 M
+                - generic [ref=e448]:
+                  - generic [ref=e449]: Day 30 · baseline
+                  - generic [ref=e450]: $80.0 M
+                - generic [ref=e451]:
+                  - generic [ref=e452]: Day 30 · stressed
+                  - generic [ref=e453]: $59.3 M
+                - generic [ref=e454]:
+                  - generic [ref=e455]: Baseline
+                  - generic [ref=e457]: Siemens +2w
+                  - generic [ref=e459]: Floor $40M
+              - img [ref=e461]
+              - generic [ref=e466]:
+                - generic [ref=e467]: Siemens AG · ₹ 8.4 Cr · delayed 14d
+                - generic [ref=e468]: Payroll · ₹ 2.1 Cr · day 5
+                - generic [ref=e469]: GST · ₹ 1.8 Cr · day 7
+                - generic [ref=e470]: Vendor batch · ₹ 4.2 Cr · day 12
+            - generic [ref=e471]:
+              - button "Save scenario" [ref=e472] [cursor=pointer]:
+                - img [ref=e473]
+                - text: Save scenario
+              - button "Add what-if (delay, FX shock)" [ref=e475] [cursor=pointer]
+              - button "Open in cash desk" [ref=e476] [cursor=pointer]
+        - generic [ref=e292]:
+          - generic [ref=e293]:
+            - generic [ref=e294]: AK
+            - generic [ref=e295]: Pay invoice INV-2041 to Tata Consulting, ₹12.4L from our ICICI OpEx account, approve by EOD
+          - generic [ref=e477]:
+            - generic [ref=e479]:
+              - generic [ref=e480]:
+                - generic [ref=e481]:
+                  - img [ref=e482]
+                  - text: Generated
+                - generic [ref=e484]: · sourced from Ledger · ICICI corporate channel
+                - generic [ref=e485]:
+                  - button "Copy" [ref=e486] [cursor=pointer]:
+                    - img [ref=e487]
+                  - button "Regenerate" [ref=e490] [cursor=pointer]:
+                    - img [ref=e491]
+              - generic [ref=e494]:
+                - text: Parsed payment intent. Counterparty resolved from your ledger.
+                - strong [ref=e495]: PAIN.001
+                - text: payload prepared and queued for the standard 2-of-3 ICICI OpEx approval workflow.
+            - generic [ref=e496]:
+              - generic [ref=e497]:
+                - generic [ref=e498]: Beneficiary
+                - generic [ref=e500]:
+                  - strong [ref=e501]: Tata Consulting Services Ltd
+                  - text: · HDFC ****4421 · IFSC HDFC0000240
+                - generic [ref=e502]: Amount
+                - generic [ref=e504]:
+                  - strong [ref=e505]: ₹ 12,40,000.00
+                  - text: (twelve lakh forty thousand)
+                - generic [ref=e506]: Debit account
+                - generic [ref=e508]: ICICI ****5510 — OpEx
+                - generic [ref=e509]: Reference
+                - generic [ref=e510]: INV-2041 · matched to PO-2024-3318
+                - generic [ref=e511]: Rail
+                - generic [ref=e513]:
+                  - generic [ref=e514]: RTGS
+                  - text: auto-selected · > ₹ 2 lakh
+                - generic [ref=e515]: Approval by
+                - generic [ref=e517]:
+                  - strong [ref=e518]: EOD · 23 May 2026 · 18:00 IST
+                  - text: (7h 22m remaining)
+              - generic [ref=e519]:
+                - generic [ref=e520]: Approval workflow · Zigflow
+                - generic [ref=e521]:
+                  - generic [ref=e522]:
+                    - generic [ref=e523]: Aarti K.
+                    - generic [ref=e524]: You
+                  - img [ref=e525]
+                  - generic [ref=e527]:
+                    - generic [ref=e528]: R. Mehta
+                    - generic [ref=e529]: pending
+                  - img [ref=e530]
+                  - generic [ref=e532]:
+                    - generic [ref=e533]: CFO desk
+                    - generic [ref=e534]: pending
+                  - img [ref=e535]
+                  - generic [ref=e537]:
+                    - generic [ref=e538]: Bank
+                    - generic [ref=e539]: pending
+            - generic [ref=e540]:
+              - button "Confirm and route for approval" [ref=e541] [cursor=pointer]:
+                - img [ref=e542]
+                - text: Confirm and route for approval
+              - button "Edit payment" [ref=e544] [cursor=pointer]
+              - button "Cancel" [ref=e545] [cursor=pointer]
+        - generic [ref=e546]:
+          - generic [ref=e547]:
+            - generic [ref=e548]: AK
+            - generic [ref=e549]: What's our net USD position across HDFC and Citi as of this morning?
+          - generic [ref=e550]:
+            - generic [ref=e552]:
+              - generic [ref=e553]:
+                - generic [ref=e554]:
+                  - img [ref=e555]
+                  - text: Generated
+                - generic [ref=e557]: · sourced from 4 accounts · 2 banks · live
+                - generic [ref=e558]:
+                  - button "Copy" [ref=e559] [cursor=pointer]:
+                    - img [ref=e560]
+                  - button "Regenerate" [ref=e563] [cursor=pointer]:
+                    - img [ref=e564]
+              - generic [ref=e567]:
+                - text: Net USD position is
+                - strong [ref=e568]: $5.25 M
+                - text: across 4 accounts as of 09:42 IST. Idle balance above your $1M threshold detected on Citi ****0042 — sweep instruction prepared.
+            - generic [ref=e569]:
+              - generic [ref=e570]:
+                - generic [ref=e571]:
+                  - generic [ref=e572]: Net USD
+                  - generic [ref=e573]: $5.25 M
+                - generic [ref=e574]:
+                  - generic [ref=e575]: FX exposure (INR→USD)
+                  - generic [ref=e576]: $2.84 M
+                - generic [ref=e577]:
+                  - generic [ref=e578]: Idle above threshold
+                  - generic [ref=e579]: $1.18 M
+              - generic [ref=e580]:
+                - generic [ref=e581]: Position by account · USD equiv.
+                - generic [ref=e582]:
+                  - generic "HDFC ****8821 · 37%" [ref=e583]
+                  - generic "HDFC ****3310 · 10%" [ref=e584]
+                  - generic "Citi ****0042 · 36%" [ref=e585]
+                  - generic "Citi ****0188 · 17%" [ref=e586]
+                - generic [ref=e587]:
+                  - generic [ref=e588]:
+                    - generic [ref=e590]: HDFC ****8821
+                    - generic [ref=e591]: ₹18.40 Cr
+                  - generic [ref=e592]:
+                    - generic [ref=e594]: HDFC ****3310
+                    - generic [ref=e595]: ₹5.20 Cr
+                  - generic [ref=e596]:
+                    - generic [ref=e598]: Citi ****0042
+                    - generic [ref=e599]: $2.18 M
+                  - generic [ref=e600]:
+                    - generic [ref=e602]: Citi ****0188
+                    - generic [ref=e603]: $1.04 M
+            - generic [ref=e604]:
+              - button "Approve sweep · $1.18M → cashpool" [ref=e605] [cursor=pointer]:
+                - img [ref=e606]
+                - text: Approve sweep · $1.18M → cashpool
+              - button "Export position report" [ref=e608] [cursor=pointer]:
+                - img [ref=e609]
+                - text: Export position report
+              - button "Adjust threshold" [ref=e611] [cursor=pointer]
+      - generic [ref=e358]:
+        - generic [ref=e359]: More capabilities for this workspace
+        - generic [ref=e360]:
+          - generic [ref=e361]:
+            - generic [ref=e362]:
+              - img [ref=e364]
+              - generic [ref=e366]: Exception resolution desk
+            - generic [ref=e367]: Failed payments arrive as a clickable card — error code, plain-English cause, retry / amend / reject actions.
+            - button "Try it" [ref=e368] [cursor=pointer]:
+              - text: Try it
+              - img [ref=e369]
+          - generic [ref=e371]:
+            - generic [ref=e372]:
+              - img [ref=e374]
+              - generic [ref=e376]: Regulatory & audit copilot
+            - generic [ref=e377]: Compiles audit-ready exports — every outbound payment above $100K, with approval chain attached.
+            - button "Try it" [ref=e378] [cursor=pointer]:
+              - text: Try it
+              - img [ref=e379]
+          - generic [ref=e381]:
+            - generic [ref=e382]:
+              - img [ref=e384]
+              - generic [ref=e388]: ERP reconciliation assistant
+            - generic [ref=e389]: Finds SAP open items without matching statement lines and lets you investigate / write-off / escalate in line.
+            - button "Try it" [ref=e390] [cursor=pointer]:
+              - text: Try it
+              - img [ref=e391]
+  - button "Open Next.js Dev Tools" [ref=e398] [cursor=pointer]:
+    - img [ref=e399]
+  - alert [ref=e405]
+  - button "Web Inspector" [ref=e407]:
+    - note [ref=e408]:
+      - generic [ref=e409]: "🪁 Big update: Series A, Threads and CopilotKit Enterprise Intelligence"
+    - img "Inspector logo" [ref=e411]

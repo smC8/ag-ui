@@ -1,0 +1,428 @@
+- generic [ref=e1]:
+  - generic [ref=e2]:
+    - complementary "Primary navigation" [ref=e3]:
+      - generic [ref=e4]:
+        - generic [ref=e6]: lynqx
+        - generic [ref=e7]: v2.4
+      - button "Indus Treasury Corporate · Executive" [ref=e9] [cursor=pointer]:
+        - img [ref=e11]
+        - generic [ref=e14]:
+          - generic [ref=e15]: Indus Treasury
+          - generic [ref=e16]: Corporate · Executive
+        - img [ref=e17]
+      - navigation [ref=e19]:
+        - generic [ref=e20]:
+          - generic [ref=e21]: Operate
+          - button "Overview" [ref=e22] [cursor=pointer]:
+            - img [ref=e23]
+            - generic [ref=e26]: Overview
+          - button "Copilot AI" [ref=e27] [cursor=pointer]:
+            - img [ref=e28]
+            - generic [ref=e30]: Copilot
+            - generic [ref=e31]: AI
+          - button "Accounts" [ref=e32] [cursor=pointer]:
+            - img [ref=e33]
+            - generic [ref=e36]: Accounts
+          - button "Transactions" [ref=e37] [cursor=pointer]:
+            - img [ref=e38]
+            - generic [ref=e40]: Transactions
+          - button "Statements" [ref=e41] [cursor=pointer]:
+            - img [ref=e42]
+            - generic [ref=e45]: Statements
+          - button "Link account" [ref=e46] [cursor=pointer]:
+            - img [ref=e47]
+            - generic [ref=e50]: Link account
+          - button "Operations" [ref=e51] [cursor=pointer]:
+            - img [ref=e52]
+            - generic [ref=e54]: Operations
+        - generic [ref=e55]:
+          - generic [ref=e56]: Develop
+          - button "Developer" [ref=e57] [cursor=pointer]:
+            - img [ref=e58]
+            - generic [ref=e61]: Developer
+        - generic [ref=e62]:
+          - generic [ref=e63]: Configure
+          - button "Marketplace" [ref=e64] [cursor=pointer]:
+            - img [ref=e65]
+            - generic [ref=e70]: Marketplace
+          - button "Team" [ref=e71] [cursor=pointer]:
+            - img [ref=e72]
+            - generic [ref=e77]: Team
+          - button "Settings" [ref=e78] [cursor=pointer]:
+            - img [ref=e79]
+            - generic [ref=e82]: Settings
+      - generic [ref=e84]:
+        - generic [ref=e87]: All systems normal
+        - generic [ref=e88]: 99.98% · 142ms p95
+    - generic [ref=e91]:
+      - generic [ref=e92]:
+        - generic [ref=e93]:
+          - img [ref=e94]
+          - text: Treasury copilot · powered by CopilotKit + Zigflow
+        - heading "Ask Lynqx anything about cash, payments, or reconciliation." [level=1] [ref=e96]
+        - paragraph [ref=e97]: Ask in plain language. Lynqx parses the intent, queries your live data layer, and renders a structured, actionable card — never a wall of text.
+      - generic [ref=e98]:
+        - generic [ref=e99]:
+          - img [ref=e101]
+          - textbox "Describe what you need — Lynqx will plan, query, and render a card you can act on…" [active] [ref=e103]: What's the breakdown of API response statuses over the last few days?
+          - button "Send" [ref=e402] [cursor=pointer]:
+            - text: Send
+            - img [ref=e403]
+        - generic [ref=e104]:
+          - generic [ref=e105]: Try
+          - button "What's our net USD position across HDFC and Citi as of this morning?" [ref=e106] [cursor=pointer]
+          - button "Pay invoice INV-2041 to Tata Consulting, ₹12.4L from ICICI OpEx, approve by EOD" [ref=e107] [cursor=pointer]
+          - button "30-day cash forecast if the Siemens payment delays by 2 weeks" [ref=e108] [cursor=pointer]
+      - generic [ref=e110]:
+        - generic [ref=e111]: How it runs
+        - generic [ref=e112]:
+          - generic [ref=e113]:
+            - img [ref=e114]
+            - generic [ref=e116]:
+              - generic [ref=e117]: Natural language
+              - generic [ref=e118]: user intent
+          - img [ref=e119]
+        - generic [ref=e121]:
+          - generic [ref=e122]:
+            - img [ref=e123]
+            - generic [ref=e125]:
+              - generic [ref=e126]: CopilotKit
+              - generic [ref=e127]: frontend
+          - img [ref=e128]
+        - generic [ref=e130]:
+          - generic [ref=e131]:
+            - img [ref=e132]
+            - generic [ref=e137]:
+              - generic [ref=e138]: AG-UI ⇄ Zigflow
+              - generic [ref=e139]: agent backend
+          - img [ref=e140]
+        - generic [ref=e142]:
+          - generic [ref=e143]:
+            - img [ref=e144]
+            - generic [ref=e146]:
+              - generic [ref=e147]: Lynqx API
+              - generic [ref=e148]: payments · balances
+          - img [ref=e149]
+        - generic [ref=e152]:
+          - img [ref=e153]
+          - generic [ref=e156]:
+            - generic [ref=e157]: Generative UI
+            - generic [ref=e158]: rendered card
+      - generic [ref=e159]:
+        - generic [ref=e160]: Live transcript · session 8f4a · this workspace
+        - generic [ref=e161]:
+          - generic [ref=e162]:
+            - generic [ref=e163]: AK
+            - generic [ref=e164]: 30-day cash forecast — what if the Siemens payment delays by 2 weeks?
+          - generic [ref=e165]:
+            - generic [ref=e167]:
+              - generic [ref=e168]:
+                - generic [ref=e169]:
+                  - img [ref=e170]
+                  - text: Generated
+                - generic [ref=e172]: · sourced from CAMT.053 history · scheduled payments · SAP open items
+                - generic [ref=e173]:
+                  - button "Copy" [ref=e174] [cursor=pointer]:
+                    - img [ref=e175]
+                  - button "Regenerate" [ref=e178] [cursor=pointer]:
+                    - img [ref=e179]
+              - generic [ref=e182]:
+                - text: 30-day cash position with the
+                - strong [ref=e183]: Siemens delay
+                - text: scenario applied. Position dips to
+                - strong [ref=e184]: $48.2M
+                - text: on day 17 — still ahead of your $40M floor, but tighter than baseline.
+            - generic [ref=e185]:
+              - generic [ref=e186]:
+                - generic [ref=e187]:
+                  - generic [ref=e188]: Today
+                  - generic [ref=e189]: $72.4 M
+                - generic [ref=e190]:
+                  - generic [ref=e191]: Day 30 · baseline
+                  - generic [ref=e192]: $80.0 M
+                - generic [ref=e193]:
+                  - generic [ref=e194]: Day 30 · stressed
+                  - generic [ref=e195]: $59.3 M
+                - generic [ref=e196]:
+                  - generic [ref=e197]: Baseline
+                  - generic [ref=e199]: Siemens +2w
+                  - generic [ref=e201]: Floor $40M
+              - img [ref=e203]
+              - generic [ref=e208]:
+                - generic [ref=e209]: Siemens AG · ₹ 8.4 Cr · delayed 14d
+                - generic [ref=e210]: Payroll · ₹ 2.1 Cr · day 5
+                - generic [ref=e211]: GST · ₹ 1.8 Cr · day 7
+                - generic [ref=e212]: Vendor batch · ₹ 4.2 Cr · day 12
+            - generic [ref=e213]:
+              - button "Save scenario" [ref=e214] [cursor=pointer]:
+                - img [ref=e215]
+                - text: Save scenario
+              - button "Add what-if (delay, FX shock)" [ref=e217] [cursor=pointer]
+              - button "Open in cash desk" [ref=e218] [cursor=pointer]
+        - generic [ref=e219]:
+          - generic [ref=e220]:
+            - generic [ref=e221]: AK
+            - generic [ref=e222]: Pay invoice INV-2041 to Tata Consulting, ₹12.4L from our ICICI OpEx account, approve by EOD
+          - generic [ref=e223]:
+            - generic [ref=e225]:
+              - generic [ref=e226]:
+                - generic [ref=e227]:
+                  - img [ref=e228]
+                  - text: Generated
+                - generic [ref=e230]: · sourced from Ledger · ICICI corporate channel
+                - generic [ref=e231]:
+                  - button "Copy" [ref=e232] [cursor=pointer]:
+                    - img [ref=e233]
+                  - button "Regenerate" [ref=e236] [cursor=pointer]:
+                    - img [ref=e237]
+              - generic [ref=e240]:
+                - text: Parsed payment intent. Counterparty resolved from your ledger.
+                - strong [ref=e241]: PAIN.001
+                - text: payload prepared and queued for the standard 2-of-3 ICICI OpEx approval workflow.
+            - generic [ref=e242]:
+              - generic [ref=e243]:
+                - generic [ref=e244]: Beneficiary
+                - generic [ref=e246]:
+                  - strong [ref=e247]: Tata Consulting Services Ltd
+                  - text: · HDFC ****4421 · IFSC HDFC0000240
+                - generic [ref=e248]: Amount
+                - generic [ref=e250]:
+                  - strong [ref=e251]: ₹ 12,40,000.00
+                  - text: (twelve lakh forty thousand)
+                - generic [ref=e252]: Debit account
+                - generic [ref=e254]: ICICI ****5510 — OpEx
+                - generic [ref=e255]: Reference
+                - generic [ref=e256]: INV-2041 · matched to PO-2024-3318
+                - generic [ref=e257]: Rail
+                - generic [ref=e259]:
+                  - generic [ref=e260]: RTGS
+                  - text: auto-selected · > ₹ 2 lakh
+                - generic [ref=e261]: Approval by
+                - generic [ref=e263]:
+                  - strong [ref=e264]: EOD · 23 May 2026 · 18:00 IST
+                  - text: (7h 22m remaining)
+              - generic [ref=e265]:
+                - generic [ref=e266]: Approval workflow · Zigflow
+                - generic [ref=e267]:
+                  - generic [ref=e268]:
+                    - generic [ref=e269]: Aarti K.
+                    - generic [ref=e270]: You
+                  - img [ref=e271]
+                  - generic [ref=e273]:
+                    - generic [ref=e274]: R. Mehta
+                    - generic [ref=e275]: pending
+                  - img [ref=e276]
+                  - generic [ref=e278]:
+                    - generic [ref=e279]: CFO desk
+                    - generic [ref=e280]: pending
+                  - img [ref=e281]
+                  - generic [ref=e283]:
+                    - generic [ref=e284]: Bank
+                    - generic [ref=e285]: pending
+            - generic [ref=e286]:
+              - button "Confirm and route for approval" [ref=e287] [cursor=pointer]:
+                - img [ref=e288]
+                - text: Confirm and route for approval
+              - button "Edit payment" [ref=e290] [cursor=pointer]
+              - button "Cancel" [ref=e291] [cursor=pointer]
+        - generic [ref=e292]:
+          - generic [ref=e293]:
+            - generic [ref=e294]: AK
+            - generic [ref=e295]: What's our net USD position across HDFC and Citi as of this morning?
+          - generic [ref=e296]:
+            - generic [ref=e298]:
+              - generic [ref=e299]:
+                - generic [ref=e300]:
+                  - img [ref=e301]
+                  - text: Generated
+                - generic [ref=e303]: · sourced from 4 accounts · 2 banks · live
+                - generic [ref=e304]:
+                  - button "Copy" [ref=e305] [cursor=pointer]:
+                    - img [ref=e306]
+                  - button "Regenerate" [ref=e309] [cursor=pointer]:
+                    - img [ref=e310]
+              - generic [ref=e313]:
+                - text: Net USD position is
+                - strong [ref=e314]: $5.25 M
+                - text: across 4 accounts as of 09:42 IST. Idle balance above your $1M threshold detected on Citi ****0042 — sweep instruction prepared.
+            - generic [ref=e315]:
+              - generic [ref=e316]:
+                - generic [ref=e317]:
+                  - generic [ref=e318]: Net USD
+                  - generic [ref=e319]: $5.25 M
+                - generic [ref=e320]:
+                  - generic [ref=e321]: FX exposure (INR→USD)
+                  - generic [ref=e322]: $2.84 M
+                - generic [ref=e323]:
+                  - generic [ref=e324]: Idle above threshold
+                  - generic [ref=e325]: $1.18 M
+              - generic [ref=e326]:
+                - generic [ref=e327]: Position by account · USD equiv.
+                - generic [ref=e328]:
+                  - generic "HDFC ****8821 · 37%" [ref=e329]
+                  - generic "HDFC ****3310 · 10%" [ref=e330]
+                  - generic "Citi ****0042 · 36%" [ref=e331]
+                  - generic "Citi ****0188 · 17%" [ref=e332]
+                - generic [ref=e333]:
+                  - generic [ref=e334]:
+                    - generic [ref=e336]: HDFC ****8821
+                    - generic [ref=e337]: ₹18.40 Cr
+                  - generic [ref=e338]:
+                    - generic [ref=e340]: HDFC ****3310
+                    - generic [ref=e341]: ₹5.20 Cr
+                  - generic [ref=e342]:
+                    - generic [ref=e344]: Citi ****0042
+                    - generic [ref=e345]: $2.18 M
+                  - generic [ref=e346]:
+                    - generic [ref=e348]: Citi ****0188
+                    - generic [ref=e349]: $1.04 M
+            - generic [ref=e350]:
+              - button "Approve sweep · $1.18M → cashpool" [ref=e351] [cursor=pointer]:
+                - img [ref=e352]
+                - text: Approve sweep · $1.18M → cashpool
+              - button "Export position report" [ref=e354] [cursor=pointer]:
+                - img [ref=e355]
+                - text: Export position report
+              - button "Adjust threshold" [ref=e357] [cursor=pointer]
+      - generic [ref=e358]:
+        - generic [ref=e359]: More capabilities for this workspace
+        - generic [ref=e360]:
+          - generic [ref=e361]:
+            - generic [ref=e362]:
+              - img [ref=e364]
+              - generic [ref=e366]: Exception resolution desk
+            - generic [ref=e367]: Failed payments arrive as a clickable card — error code, plain-English cause, retry / amend / reject actions.
+            - button "Try it" [ref=e368] [cursor=pointer]:
+              - text: Try it
+              - img [ref=e369]
+          - generic [ref=e371]:
+            - generic [ref=e372]:
+              - img [ref=e374]
+              - generic [ref=e376]: Regulatory & audit copilot
+            - generic [ref=e377]: Compiles audit-ready exports — every outbound payment above $100K, with approval chain attached.
+            - button "Try it" [ref=e378] [cursor=pointer]:
+              - text: Try it
+              - img [ref=e379]
+          - generic [ref=e381]:
+            - generic [ref=e382]:
+              - img [ref=e384]
+              - generic [ref=e388]: ERP reconciliation assistant
+            - generic [ref=e389]: Finds SAP open items without matching statement lines and lets you investigate / write-off / escalate in line.
+            - button "Try it" [ref=e390] [cursor=pointer]:
+              - text: Try it
+              - img [ref=e391]
+  - button "Open Next.js Dev Tools" [ref=e398] [cursor=pointer]:
+    - img [ref=e399]
+  - alert [ref=e405]
+  - generic [ref=e412]:
+    - generic [ref=e413]:
+      - generic [ref=e414]:
+        - generic [ref=e415]:
+          - img "Inspector logo" [ref=e417]
+          - generic [ref=e418]:
+            - button "All Agents" [ref=e421]:
+              - generic [ref=e422]: All Agents
+              - img [ref=e424]
+            - generic [ref=e426]:
+              - button "Dock to left" [ref=e427]:
+                - img [ref=e428]
+              - button "Settings" [ref=e430]:
+                - img [ref=e431]
+              - button "Close Web Inspector" [ref=e434]:
+                - img [ref=e435]
+        - generic [ref=e438]:
+          - button "AG-UI Events" [pressed] [ref=e439] [cursor=pointer]:
+            - img [ref=e441]
+            - generic [ref=e443]: AG-UI Events
+          - button "Agent" [ref=e444]:
+            - img [ref=e446]
+            - generic [ref=e449]: Agent
+          - button "Frontend Tools" [ref=e450]:
+            - img [ref=e452]
+            - generic [ref=e456]: Frontend Tools
+          - button "Context" [ref=e457]:
+            - img [ref=e459]
+            - generic [ref=e462]: Context
+          - button "Threads" [ref=e463]:
+            - img [ref=e465]
+            - generic [ref=e467]: Threads
+      - generic [ref=e468]:
+        - generic [ref=e469]:
+          - generic [ref=e470]:
+            - generic [ref=e471]:
+              - img [ref=e473]
+              - generic [ref=e476]: Announcement
+              - button "Dismiss announcement" [ref=e477] [cursor=pointer]:
+                - img [ref=e478]
+            - generic [ref=e482]:
+              - heading "Introducing CopilotKit Enterprise Intelligence" [level=2] [ref=e483]
+              - paragraph [ref=e484]:
+                - text: We’re excited to
+                - link "announce our Series A" [ref=e485] [cursor=pointer]:
+                  - /url: https://go.copilotkit.ai/copilotkit-techcrunch-announcement?ref=cpk-inspector&posthog_distinct_id=19384d07-3195-4fbf-89e3-de21b366889d
+                - text: and launch
+                - strong [ref=e486]: CopilotKit Enterprise Intelligence
+                - text: — starting with
+                - strong [ref=e487]: Threads
+                - text: ", available today in v1.57."
+              - heading "Threads" [level=3] [ref=e488]
+              - paragraph [ref=e489]: "Threads bring persistent conversation infrastructure to production agentic apps:"
+              - list [ref=e490]:
+                - listitem [ref=e491]:
+                  - strong [ref=e492]: Bring your own database
+                  - text: — self-host Threads and keep full control of your data
+                - listitem [ref=e493]:
+                  - strong [ref=e494]: Full Generative UI support
+                  - text: — rich UI, A2UI, MCP apps, advanced state sync, multimodal uploads, and soon voice + transcripts
+                - listitem [ref=e495]:
+                  - strong [ref=e496]: Built for production
+                  - text: — inspect, debug, and reason through agent interactions locally
+                - listitem [ref=e497]:
+                  - strong [ref=e498]: Automatic migrations
+                  - text: — updates ship frequently, and your threads keep working as the schema evolves
+              - paragraph [ref=e499]:
+                - link "Try Threads →" [ref=e500] [cursor=pointer]:
+                  - /url: https://go.copilotkit.ai/threads-docs?ref=cpk-inspector&posthog_distinct_id=19384d07-3195-4fbf-89e3-de21b366889d
+              - paragraph [ref=e501]
+              - heading "Early access to what’s next" [level=3] [ref=e503]
+              - paragraph [ref=e504]: "CopilotKit Enterprise Intelligence also includes:"
+              - list [ref=e505]:
+                - listitem [ref=e506]:
+                  - strong [ref=e507]: Insight
+                  - text: — see how users interact with your agents in production
+                - listitem [ref=e508]:
+                  - strong [ref=e509]: Self-Learning
+                  - text: — agents that improve from every interaction
+              - paragraph [ref=e510]:
+                - link "Request access →" [ref=e511] [cursor=pointer]:
+                  - /url: https://go.copilotkit.ai/contact-us?ref=cpk-inspector&posthog_distinct_id=19384d07-3195-4fbf-89e3-de21b366889d
+              - paragraph [ref=e512]:
+                - link "Talk to an expert →" [ref=e513] [cursor=pointer]:
+                  - /url: https://go.copilotkit.ai/contact-us?ref=cpk-inspector&posthog_distinct_id=19384d07-3195-4fbf-89e3-de21b366889d
+              - separator [ref=e514]
+              - heading "Also new" [level=2] [ref=e515]
+              - paragraph [ref=e516]: CopilotKit has been shipping tons of new features you may not already be aware of.
+              - paragraph [ref=e517]: "For example:"
+              - list [ref=e518]:
+                - listitem [ref=e519]: All-new Inspector design with a built-in threads view
+                - listitem [ref=e520]: Reasoning message rendering
+                - listitem [ref=e521]: File attachment support
+                - listitem [ref=e522]: Edge runtime support for Vercel Edge, Cloudflare Workers, and any other Web Fetch runtimes
+              - paragraph [ref=e523]:
+                - link "Read the release notes →" [ref=e524] [cursor=pointer]:
+                  - /url: https://go.copilotkit.ai/copilotkit-release-notes?ref=cpk-inspector&posthog_distinct_id=19384d07-3195-4fbf-89e3-de21b366889d
+              - separator [ref=e525]
+              - heading "Update now" [level=2] [ref=e526]
+              - generic [ref=e527]:
+                - code [ref=e529]: npm install @copilotkit/react-core@latest @copilotkit/runtime@latest
+                - button "Copy code" [ref=e530] [cursor=pointer]: Copy
+            - button "Show more ↓" [ref=e531] [cursor=pointer]
+          - generic [ref=e532]:
+            - img [ref=e534]
+            - generic [ref=e536]: No events yet
+            - generic [ref=e537]: Events are recorded live. Run the agent to see them here.
+        - generic "Live runtime connection established." [ref=e539]:
+          - img [ref=e541]
+          - generic [ref=e543]: Connected
+          - generic [ref=e544]: Live runtime connection established.
+    - img [ref=e546]

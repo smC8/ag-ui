@@ -1,0 +1,60 @@
+- generic [ref=e1]:
+  - generic [ref=e2]:
+    - complementary "Primary navigation" [ref=e3]:
+      - generic [ref=e4]:
+        - generic [ref=e6]: lynqx
+        - generic [ref=e7]: v2.4
+      - button "Indus Treasury Corporate · Executive" [ref=e9] [cursor=pointer]:
+        - img [ref=e11]
+        - generic [ref=e14]:
+          - generic [ref=e15]: Indus Treasury
+          - generic [ref=e16]: Corporate · Executive
+        - img [ref=e17]
+      - navigation [ref=e19]:
+        - generic [ref=e20]:
+          - generic [ref=e21]: Operate
+          - button "Overview" [ref=e22] [cursor=pointer]:
+            - img [ref=e23]
+            - generic [ref=e26]: Overview
+          - button "Copilot AI" [ref=e27] [cursor=pointer]:
+            - img [ref=e28]
+            - generic [ref=e30]: Copilot
+            - generic [ref=e31]: AI
+          - button "Accounts" [ref=e32] [cursor=pointer]:
+            - img [ref=e33]
+            - generic [ref=e36]: Accounts
+          - button "Transactions" [ref=e37] [cursor=pointer]:
+            - img [ref=e38]
+            - generic [ref=e40]: Transactions
+          - button "Statements" [ref=e41] [cursor=pointer]:
+            - img [ref=e42]
+            - generic [ref=e45]: Statements
+          - button "Link account" [ref=e46] [cursor=pointer]:
+            - img [ref=e47]
+            - generic [ref=e50]: Link account
+          - button "Operations" [ref=e51] [cursor=pointer]:
+            - img [ref=e52]
+            - generic [ref=e54]: Operations
+        - generic [ref=e55]:
+          - generic [ref=e56]: Develop
+          - button "Developer" [active] [ref=e57] [cursor=pointer]:
+            - img [ref=e58]
+            - generic [ref=e61]: Developer
+        - generic [ref=e62]:
+          - generic [ref=e63]: Configure
+          - button "Marketplace" [ref=e64] [cursor=pointer]:
+            - img [ref=e65]
+            - generic [ref=e70]: Marketplace
+          - button "Team" [ref=e71] [cursor=pointer]:
+            - img [ref=e72]
+            - generic [ref=e77]: Team
+          - button "Settings" [ref=e78] [cursor=pointer]:
+            - img [ref=e79]
+            - generic [ref=e82]: Settings
+      - generic [ref=e84]:
+        - generic [ref=e87]: All systems normal
+        - generic [ref=e88]: 99.98% · 142ms p95
+    - paragraph [ref=e296]: devconsole — coming soon
+  - button "Open Next.js Dev Tools" [ref=e290] [cursor=pointer]:
+    - img [ref=e291]
+  - alert [ref=e294]
